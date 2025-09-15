@@ -1,0 +1,44 @@
+// app global css in SCSS form
+// app global css in SCSS form
+// app global css in SCSS form
+html,
+body {
+  font-family: Figtree, ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans',
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  user-select: none;
+}
+
+.q-field__label,
+.q-item__label,
+.q-checkbox__label,
+.q-field__native {
+  font-weight: 500;
+}
+
+.q-table tbody tr td {
+  font-weight: 600 !important;
+}
+
+.my-font {
+  font-family: 'Calibri', sans-serif;
+  font-weight: 800;
+}
+
+.c-font {
+  font-family: 'Calibri', sans-serif;
+}
+
+.text-center {
+  text-align: center !important;
+  justify-content: center;
+}
+
+.q-markup-table th {
+  background-color: rgb(234, 234, 234);
+}
+
+.q-table tbody tr.selected {
+  background-color: #62cdff;
+}
